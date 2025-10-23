@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>JS Test</title>
+</head>
+<body>
+  <h1>JavaScript Test</h1>
+  <p id="output">Ergebnis erscheint hier…</p>
+
+  <script>
+    // Test 1: Ausgabe im Browser & Konsole
+    console.log("✅ JavaScript funktioniert!");
+    document.getElementById("output").textContent = "✅ JavaScript läuft einwandfrei!";
+
+    // Test 2: Kleine Berechnung
+    function sum(a, b) {
+      return a + b;
+    }
+    console.log("2 + 3 =", sum(2, 3));
+
+    // Test 3: Mini-Array-Manipulation
+    const namen = ["Lina", "Tom", "Sara"];
+    namen.push("Alex");
+    console.log("Aktuelle Namen:", namen);
+
+    // Test 4: Schleife & Bedingung
+    for (let i = 1; i <= 5; i++) {
+      console.log(`Schleife Nr. ${i}`);
+      if (i === 5) console.log("Test erfolgreich abgeschlossen!");
+    }
+  </script>
+</body>
+</html>
